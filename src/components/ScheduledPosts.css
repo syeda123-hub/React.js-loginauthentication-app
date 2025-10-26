@@ -1,0 +1,44 @@
+.schedule-container {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+  }
+  
+  .schedule-container h2 {
+    font-size: 1.5rem;
+    color: #6b46c1;
+    margin-bottom: 15px;
+  }
+  
+  .schedule-btn {
+    background-color: #6b46c1;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 15px;
+  }
+  
+  .schedule-btn:hover {
+    background-color: #553c9a;
+  }
+  
+  ul {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  .post-item {
+    background-color: #f3f4f6;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 5px;
+    font-size: 1rem;
+    color: #333;
+  }
+  

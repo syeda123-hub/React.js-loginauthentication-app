@@ -1,0 +1,38 @@
+.dashboard-container {
+    padding: 20px;
+    margin-left: 260px; /* Adjust to fit sidebar */
+  }
+  
+  .analytics-section, .schedule-section {
+    margin-top: 20px;
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  h3 {
+    margin-bottom: 10px;
+  }
+  
+  .schedule-btn {
+    background: #28a745;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .schedule-btn:hover {
+    background: #218838;
+  }
+  
+  .post-item {
+    list-style: none;
+    padding: 8px;
+    background: #f4f4f4;
+    margin-top: 5px;
+    border-radius: 5px;
+  }
+  
